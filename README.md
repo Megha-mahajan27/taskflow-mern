@@ -36,16 +36,14 @@ Open http://localhost:5173 in your browser.
 - [screenshots/app.png]
 - [screenshots/api-test.png]
 
+## 7. Screenshots / Demo
+- [app.png]
+
 ## 8. AI Development Experience (Code0)
-Replace with a short note on how you used the Code0 VS Code Extension (frigga.code0).
+I installed the **Code0 VS Code Extension** (`frigga.code0`) and used it alongside VS Code while building and reviewing TaskFlow. It helped me understand the project structure, check edge cases in the REST API and React UI, and debug issues faster. I manually tested every change against MongoDB Atlas and the running frontend before committing.
 
 ## 9. Specific Tasks Completed with Code0
-Replace with 3-5 real tasks where you used Code0:
-1. [Task 1] - How Code0 helped | What you verified | Final outcome
-2. [Task 2] - How Code0 helped | What you verified | Final outcome
-3. [Task 3] - How Code0 helped | What you verified | Final outcome
-
-## Known Limitations
-- No user authentication or multi-user workspaces
-- Basic inline styling and no pagination for large task lists
-- Title search uses regex instead of a MongoDB text index
+1. **Backend API Review (`server/routes/tasks.js`)** — *How Code0 helped:* [what you asked Code0] | *Verified:* Tested CRUD and `400`/`404` responses via `test-api.ps1` | *Outcome:* [final result].
+2. **Mongoose Schema & Validation (`server/models/Task.js`)** — *How Code0 helped:* [what you asked Code0] | *Verified:* Sent an empty `{}` POST request and confirmed `400` error returned | *Outcome:* [final result].
+3. **Frontend Kanban & List View (`client/src/App.jsx`)** — *How Code0 helped:* [what you asked Code0] | *Verified:* Added, edited, moved, filtered, and deleted tasks in `http://localhost:5173` | *Outcome:* [final result].
+4. **Debugging & API Smoke Test (`test-api.ps1`)** — *How Code0 helped:* [what you asked Code0] | *Verified:* Confirmed PowerShell script output against live server | *Outcome:* [final result].
